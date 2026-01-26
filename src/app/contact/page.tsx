@@ -76,7 +76,7 @@ export default function ContactPage() {
               <h1 className="text-white font-bold">Phone</h1>
               <p className="text-white/70">Speak to our team for support</p>
 
-              <h1 className="font-bold text-white">+44 (0)20 1234 5678</h1>
+              <h1 className="font-bold text-white">+44 7398 658048</h1>
             </div>
           </div>
         </div>
